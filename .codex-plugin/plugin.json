@@ -1,0 +1,43 @@
+{
+  "name": "agent-skill-jj",
+  "version": "0.1.0",
+  "description": "Jujutsu (jj) PR workflows — task workspaces, two-phase review, prek, stacked PRs",
+  "author": {
+    "name": "agent-skill-jj contributors",
+    "url": "https://github.com/manji-0/agent-skill-jj"
+  },
+  "homepage": "https://github.com/manji-0/agent-skill-jj",
+  "repository": "https://github.com/manji-0/agent-skill-jj",
+  "license": "MIT",
+  "keywords": [
+    "jj",
+    "jujutsu",
+    "git",
+    "pull-request",
+    "prek",
+    "pre-commit",
+    "workspaces",
+    "conventional-commits",
+    "coding-agent"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Jujutsu PR Workflows",
+    "shortDescription": "jj workspaces, two-phase PR, prek",
+    "longDescription": "Guide agents through Jujutsu task workspaces, global task maps, Draft vs in-review PR phases, prek hooks, Conventional Commits, and stacked PR split criteria.",
+    "developerName": "agent-skill-jj contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/manji-0/agent-skill-jj",
+    "privacyPolicyURL": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+    "termsOfServiceURL": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "defaultPrompt": [
+      "Use $jj to set up a task workspace and draft PR workflow for this change.",
+      "Use $jj to address review comments with the two-phase commit rules."
+    ]
+  }
+}

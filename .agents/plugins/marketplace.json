@@ -1,0 +1,20 @@
+{
+  "name": "agent-skill-jj",
+  "interface": {
+    "displayName": "Jujutsu PR Workflows"
+  },
+  "plugins": [
+    {
+      "name": "agent-skill-jj",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

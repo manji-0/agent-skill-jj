@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agent-skill-jj",
+  "description": "Jujutsu (jj) GitHub PR workflow harness for agents",
+  "owner": {
+    "name": "agent-skill-jj contributors"
+  },
+  "plugins": [
+    {
+      "name": "agent-skill-jj",
+      "description": "jj task workspaces, two-phase PR, prek, Conventional Commits, stacked PR guidance",
+      "source": "./",
+      "category": "development",
+      "homepage": "https://github.com/manji-0/agent-skill-jj",
+      "strict": false,
+      "skills": [
+        "./skills/jj"
+      ]
+    }
+  ]
+}

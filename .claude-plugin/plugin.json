@@ -1,0 +1,26 @@
+{
+  "name": "agent-skill-jj",
+  "description": "Jujutsu (jj) PR workflows — task workspaces, two-phase review, prek, stacked PRs",
+  "version": "0.1.0",
+  "author": {
+    "name": "agent-skill-jj contributors",
+    "url": "https://github.com/manji-0/agent-skill-jj"
+  },
+  "homepage": "https://github.com/manji-0/agent-skill-jj",
+  "repository": "https://github.com/manji-0/agent-skill-jj",
+  "license": "MIT",
+  "skills": [
+    "./skills/jj"
+  ],
+  "keywords": [
+    "jj",
+    "jujutsu",
+    "git",
+    "pull-request",
+    "prek",
+    "pre-commit",
+    "workspaces",
+    "conventional-commits",
+    "coding-agent"
+  ]
+}
